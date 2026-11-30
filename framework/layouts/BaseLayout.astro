@@ -47,6 +47,7 @@ const ogImage = new URL(siteConfig.art.ogImage, siteConfig.url).href;
         <script is:inline define:vars={{ gaId }}>
           window.dataLayer = window.dataLayer || [];
           function gtag(){window.dataLayer.push(arguments);}
+          window.gtag = gtag;
           gtag('js', new Date());
           gtag('config', gaId);
           document.addEventListener('click', function (e) {
@@ -55,10 +56,10 @@ const ogImage = new URL(siteConfig.art.ogImage, siteConfig.url).href;
             var href = a.href || '';
             var partner = a.getAttribute('data-aff-partner') || (href.indexOf('lootbar.com') !== -1 ? 'lootbar' : href.indexOf('eldorado.gg') !== -1 ? 'eldorado' : '');
             if (!partner) return;
-            gtag('event', 'affiliate_click', {
+            window.gtag('event', 'affiliate_click', {
               partner: partner,
               game: 'we-march-as-one',
-              placement: a.getAttribute('data-aff-placement') || window.location.pathname,
+              placement: a.getAttribute('data-aff-placement') || 'inline_link',
               link_url: href
             });
           });
