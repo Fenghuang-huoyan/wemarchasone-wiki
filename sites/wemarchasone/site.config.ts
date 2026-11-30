@@ -6,7 +6,10 @@ export const siteConfig = {
   steamAppId: 5189160,
   steamUrl: 'https://store.steampowered.com/app/5189160/We_March_as_One/',
   supportEmail: 'playwemarchasone@gmail.com',
-  social: [] as { href: string; label: string }[],
+  social: [
+    { href: 'https://dropcodex.com/we-march-as-one/calculator/', label: 'DropCodex 8-Shape Simulator' },
+    { href: 'https://dropcodex.com/we-march-as-one/guide/', label: 'DropCodex Strategy Guide' },
+  ] as { href: string; label: string }[],
   developer: 'dux',
   publisher: 'dux',
   tagline: 'Unofficial English fan guide to the incremental auto battler about painting an army of shapes.',
@@ -64,6 +67,10 @@ export const siteConfig = {
       'Client-verified unit stats, armor counters, 62 skill tree nodes, and 25 campaign waves unpacked from Demo Build #26192930 (26 Nov 2026).',
   },
   databases: [
+    {
+      href: 'https://dropcodex.com/we-march-as-one/calculator/',
+      label: 'DropCodex 8-Shape Counter & Bounty Simulator',
+    },
     {
       href: 'https://store.steampowered.com/app/5189160/We_March_as_One/',
       label: 'Steam store page',
