@@ -1,0 +1,9 @@
+# We March as One Wiki & Army Calculator (wemarchasone.wiki)
+> Patch-verified English unit database, armor counter simulator, and 62-node skill tree guide for We March as One.
+
+## Key Pages
+- [Home & Overview](https://wemarchasone.wiki/)
+- [Army Wave & Counter Calculator](https://wemarchasone.wiki/calculator)
+- [All Units & Armor Multipliers](https://wemarchasone.wiki/units)
+- [Skill Tree & Progression Guide](https://wemarchasone.wiki/progression)
+- [Sitemap](https://wemarchasone.wiki/sitemap-index.xml)
