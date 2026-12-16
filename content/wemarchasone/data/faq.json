@@ -1,7 +1,7 @@
 [
   {
     "q": "What are the exact unit counters in We March as One?",
-    "a": "Unpacked from Build #26192930 (ShapeWar.UnitTuning): Squares (3g, 28 HP) deal 1.5x damage to Diamonds and take 65% less cavalry damage; Triangles (3g, range 16.5) deal 1.75x damage to Squares; Diamonds (5g, speed 5.0) deal 1.5x damage to Triangles and take 45% less arrow damage. Against late-game Hexagons (1,800 HP, -70% arrow/cavalry armor), Elite Chevrons (1,000g, 400 damage) combine a 1.5x vs-Big bonus with Hexagon's 1.2x bolt vulnerability for 720 effective damage per shot.",
+    "a": "Verified in Build #26192930: Squares (3g, 28 HP) deal 1.5x damage to Diamonds and take 65% less cavalry damage; Triangles (3g, range 16.5) deal 1.75x damage to Squares; Diamonds (5g, speed 5.0) deal 1.5x damage to Triangles and take 45% less arrow damage. Against late-game Hexagons (1,800 HP, -70% arrow/cavalry armor), Elite Chevrons (1,000g, 400 damage) combine a 1.5x vs-Big bonus with Hexagon's 1.2x bolt vulnerability for 720 effective damage per shot.",
     "featured": true
   },
   {

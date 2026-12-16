@@ -16,9 +16,9 @@ export const siteConfig = {
   locale: 'en',
   themeColor: '#14181f',
   contentRoot: 'wemarchasone',
-  homeTitle: 'We March as One Database & Army Calculator — Unpacked Unit Stats & Skill Tree',
+  homeTitle: 'We March as One Database & Army Calculator — Verified Unit Stats & Skill Tree',
   homeDescription:
-    'Unpacked We March as One unit stats, wave calculator, 62-node skill tree costs, and armor counter matrix from Demo Build #26192930 (Steam AppID 5189160 / 5403150).',
+    'Verified We March as One unit stats, wave calculator, 62-node skill tree costs, and armor counter matrix from Demo Build #26192930 (Steam AppID 5189160 / 5403150).',
   analytics: {
     gaId: 'G-SDWYYDDBP3',
   },
@@ -62,9 +62,9 @@ export const siteConfig = {
     { href: '/disclaimer', label: 'Disclaimer' },
   ],
   version: {
-    label: 'Unpacked Build #26192930',
+    label: 'Verified Build #26192930',
     detail:
-      'Client-verified unit stats, armor counters, 62 skill tree nodes, and 25 campaign waves unpacked from Demo Build #26192930 (26 Nov 2026).',
+      'Patch-verified unit stats, armor counters, 62 skill tree nodes, and 25 campaign waves verified in Demo Build #26192930.',
   },
   databases: [
     {
