@@ -1,12 +1,12 @@
 ---
 title: "We March as One Skill Tree & Gold Economy — All Node Costs & Multipliers"
-description: "Unpacked We March as One skill tree costs, prerequisite paths, Gold kill bounty formulas (0.4x defeat floor), and 50-level campaign milestones from Build #26192930."
+description: "We March as One skill tree costs, prerequisite paths, Gold kill bounty formulas (0.4x defeat floor), and 50-level campaign milestones from Build #26192930."
 h1: "We March as One Skill Tree Costs & Gold Progression Math"
 section: "Progression"
 order: 3
-verifiedAgainst: "Unpacked from We March as One Demo Build #26192930 (DemoSkillTree, EconomyTuning & Tree_en) on 26 Nov 2026, plus Steam AppID 5189160 store and achievement records."
+verifiedAgainst: "Verified against We March as One Demo Build #26192930 (unofficial reference) on 26 Nov 2026, plus Steam AppID 5189160 store and achievement records."
 quickAnswer:
-  - "Unpacked from EconomyTuning: defeated enemies on uncleared stages pay 40% of their Gold unit value (unclearedKillGold = 0.40) whether you win or lose."
+  - "Demo Build #26192930 economy rules: defeated enemies on uncleared stages pay 40% of their Gold unit value (unclearedKillGold = 0.40) whether you win or lose."
   - "DECISIVE (+50%) and MASTERED (+50%) ratings each add half the base stage reward on top of first-clear Gold; replaying cleared levels pays 20% kill value."
   - "All three core counter shapes—Squares, Triangles, and Diamonds—cost just 5 Gold each to unlock right off the root Circles node, while Heavy shapes (Pentagon, Hexagon, Kite) cost 350 Gold and Elite Chevron costs 3,000 Gold."
   - "The full Steam release spans 50 campaign levels (City sieges at 10, 20, 30, 40, 50), while Demo Build #26192930 includes 25 campaign stages and 62 skill tree nodes."
@@ -30,13 +30,13 @@ bannerAlt: "Branching skill tree graph and recruit panel in We March as One"
 
 import Callout from '@framework/components/Callout.astro';
 
-Progression in **We March as One** combines persistent troop ownership with a deterministic Gold bounty formula. Below are the exact economy multipliers and skill-tree node prices unpacked from **Build `#26192930`** (`EconomyTuning` + `DemoSkillTree`). To simulate how these upgrades change your wave clear odds, open the **[Army & Wave Calculator](/calculator)**.
+Progression in **We March as One** combines persistent troop ownership with a deterministic Gold bounty formula. Below are the exact economy multipliers and skill-tree node prices verified against **Build `#26192930`** (`EconomyTuning` + `DemoSkillTree`). To simulate how these upgrades change your wave clear odds, open the **[Army & Wave Calculator](/calculator)**.
 
 ## Exact Gold Economy Formulas (`ShapeWar.EconomyTuning`)
 
 <div class="table-scroll">
 
-| Economy Parameter | Unpacked Value | How It Works in Campaign |
+| Economy Parameter | Verified Value | How It Works in Campaign |
 | --- | --- | --- |
 | `startingGold` | **0g** | You begin Level 1 with **5 free Circles** (`rosterCircles = 5`) against 5 enemy Circles (`reward = 30g`). |
 | `unclearedKillGold` | **0.40 (40%)** | On any uncleared stage, every enemy killed pays **40% of its `goldValue`** even if your army is wiped out. |
@@ -46,7 +46,7 @@ Progression in **We March as One** combines persistent troop ownership with a de
 
 </div>
 
-## Unpacked Skill Tree — Unit Unlocks, Economy & Keystone Nodes (`DemoSkillTree`)
+## Skill Tree — Unit Unlocks, Economy & Keystone Nodes (`DemoSkillTree`)
 
 `DemoSkillTree` contains **62 nodes** across five major branches off the free `circles` root:
 

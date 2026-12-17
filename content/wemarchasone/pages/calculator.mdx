@@ -1,13 +1,13 @@
 ---
 title: "We March as One Army Calculator — Wave DPS, Unit Costs & Survival Planner"
-description: "Interactive We March as One army calculator unpacked from Demo Build #26192930: compute exact unit Gold value, counter-DPS, and wave survival across Levels 1–25."
+description: "Interactive We March as One army calculator Demo Build #26192930 reference: compute exact unit Gold value, counter-DPS, and wave survival across Levels 1–25."
 h1: "We March as One Army & Wave Survival Calculator"
 section: "Calculator"
 order: 1
 toolsFirst: true
-verifiedAgainst: "Unpacked directly from We March as One Demo Build #26192930 (Steam AppID 5403150 · Unity 6000.6.0f1 resources.assets & Assembly-CSharp.dll) on 26 Nov 2026."
+verifiedAgainst: "Verified against We March as One Demo Build #26192930 (Steam AppID 5403150, unofficial reference) on 26 Nov 2026."
 quickAnswer:
-  - "All unit Gold values, HP, attack intervals, armor multipliers, and Levels 1–25 enemy rosters in this calculator are unpacked directly from Demo Build #26192930."
+  - "All unit Gold values, HP, attack intervals, armor multipliers, and Levels 1–25 enemy rosters in this calculator are verified against Demo Build #26192930."
   - "Core counter triangle: Squares deal 1.5x damage to Diamonds and take 65% less cavalry damage; Triangles deal 1.75x damage to Squares; Diamonds deal 1.5x damage to Triangles and take 45% less arrow damage."
   - "Even on a defeated attempt, EconomyTuning.unclearedKillGold pays 40% of the Gold value of every enemy unit your army kills before falling."
   - "Earning DECISIVE (+50%) and MASTERED (+50%) star milestones doubles a stage's base Gold clear reward."
@@ -31,7 +31,7 @@ import ArmyWaveCalculator from '@framework/components/ArmyWaveCalculator.astro';
 
 <ArmyWaveCalculator />
 
-## Unpacked Campaign Wave Table (Levels 1–25 · Build `#26192930`)
+## Campaign Wave Table (Levels 1–25 · Build `#26192930`)
 
 Every campaign stage in `DemoConfig` (`DemoLevel1` through `DemoLevel25`) defines exact pre-placed enemy formations (`enemyPlacements`), a target enemy army Gold value (`redTarget`), and a first-clear base Gold bounty (`goldReward`). Stages 10, 20, and 25 act as major fortress/boss spikes:
 

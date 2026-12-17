@@ -16,18 +16,18 @@ export type AdSlotConfig = {
 
 const slots = {
   afterQuickAnswer: {
-    id: '2ce34bb053b2611ca5a433bb647292e7',
+    id: '',
     format: 'native-banner',
-    scriptSrc: 'https://bauval.org/21/2ce34bb053b2611ca5a433bb647292e7',
+    scriptSrc: '',
   },
 } as const satisfies Record<string, AdSlotConfig>;
 
 export const adsConfig = {
-  network: 'adsterra' as const,
+  network: 'none' as const,
   enabled: false,
   invokeBase: '',
   /** Site-wide full script URL. A slot `scriptSrc` overrides this. */
-  scriptSrc: 'https://bauval.org/21/2ce34bb053b2611ca5a433bb647292e7',
+  scriptSrc: '',
   containerPrefix: 'container-',
   slots,
 };
