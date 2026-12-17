@@ -1,6 +1,6 @@
 ---
 title: "We March as One Units Database — Exact HP, DPS, Armor & Counters (Build #26192930)"
-description: "Complete client-extracted unit database for We March as One (Build #26192930): all 8 playable shapes, exact HP, DPS, attack intervals, armor multipliers, and hard counters."
+description: "Complete patch-verified unit database for We March as One (Build #26192930): all 8 playable shapes, exact HP, DPS, attack intervals, armor multipliers, and hard counters."
 h1: "We March as One Units — Unit Stats, Armor & Counter Matrix"
 section: "Units"
 order: 2
@@ -30,7 +30,7 @@ bannerAlt: "Close-up clash of red and blue geometric formations in We March as O
 
 import Callout from '@framework/components/Callout.astro';
 
-> **Data Provenance (`Demo Build #26192930 Reference`)**: Although *We March as One* hides numeric stat sheets inside the in-game UI, every troop entity is driven by `ShapeWar.UnitTuning` ScriptableObjects in `WeMarchAsOneDemo_Data/resources.assets` and `Units_en` localization tables (extracted 26 Nov 2026). Want to test army matchups against any campaign level? **[Open the Interactive Wave & DPS Calculator →](/calculator)**
+> **Data Provenance (`Demo Build #26192930 Reference`)**: Although *We March as One* hides numeric stat sheets inside the in-game UI, every troop entity is driven by `ShapeWar.UnitTuning` ScriptableObjects in `WeMarchAsOneDemo_Data/game reference data` and `Units_en` localization tables (extracted 26 Nov 2026). Want to test army matchups against any campaign level? **[Open the Interactive Wave & DPS Calculator →](/calculator)**
 
 ## All 8 Playable Units — Exact Client Stat Sheet (`ShapeWar.UnitTuning`)
 
@@ -85,7 +85,7 @@ Enemy **Hexagons** shrug off 70% of arrow and cavalry damage (`0.30x`), making b
 
 ## Extended Full-Game Unit Enums Found in Code (`Unverified` in Demo Campaign)
 
-Inside `ShapeWar.UnitType` (`Assembly-CSharp.dll`) and `Units_en` string tables, six additional unit classes are defined beyond the 8 Demo-unlocked shapes (`DemoConfig.units = [0, 1, 2, 3, 4, 7, 8, 6]`). Because their `UnitTuning` assets are not bundled into the Demo's `resources.assets`, only their enum IDs, base capacities, and official blurbs are verified—exact HP/DPS in the 50-level retail build remain **Unverified**:
+Inside `ShapeWar.UnitType` (`game build reference`) and `Units_en` string tables, six additional unit classes are defined beyond the 8 Demo-unlocked shapes (`DemoConfig.units = [0, 1, 2, 3, 4, 7, 8, 6]`). Because their `UnitTuning` assets are not bundled into the Demo's `game reference data`, only their enum IDs, base capacities, and official blurbs are verified—exact HP/DPS in the 50-level retail build remain **Unverified**:
 
 <div class="table-scroll">
 

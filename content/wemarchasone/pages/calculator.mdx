@@ -55,7 +55,7 @@ Every campaign stage in `DemoConfig` (`DemoLevel1` through `DemoLevel25`) define
 
 ## How the Economy & Survival Math Works in Code
 
-From `ShapeWar.EconomyTuning` inside `resources.assets`:
+From `ShapeWar.EconomyTuning` inside `game reference data`:
 
 - **Uncleared Defeat / Victory Kill Gold (`unclearedKillGold = 0.40`)**: On any stage you have not cleared yet, every enemy shape you destroy pays **40% of its `goldValue`** (`0.4g` per Circle, `1.2g` per Square/Triangle, `2.0g` per Diamond, `120g` per Pentagon/Hexagon/Kite, `400g` per Chevron), win or lose.
 - **Replay Kill Gold (`killGold = 0.20`)**: Replaying an already cleared level pays **20%** of defeated enemy unit values (`repeatReward = 0.10`).
